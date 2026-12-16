@@ -40,7 +40,7 @@
 
 - New: none. Status changes: none.
 - Evidence refreshed (live): ACC-CRIT-001 (day 55; reports frozen at 2,134; 36 business days missed; floor 11-17), ACC-MED-010 (HTTP only; HTTPS exit 35), ACC-MED-021 (0/0/0 queue while storage-blocked), ACC-LOW-013 (404).
-- Totals unchanged: 48 items (Critical 1, High 9, Medium 22, Low 16); CONFIRMED 26, SUSPECTED 4, UNVERIFIED 0, RESOLVED 18.
+- Totals: 48 items (Critical 1, High 9, Medium 22, Low 16). Item-by-item recount: CONFIRMED 27, SUSPECTED 4, UNVERIFIED 0, RESOLVED 17 (prior summaries said 26/18; only 17 items carry RESOLVED evidence; no status changed).
 - Full inventory: Notion task "Case Capital Accountant — Upgrade Backlog".
 
 ## Top actions
