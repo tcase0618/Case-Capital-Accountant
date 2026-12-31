@@ -18,7 +18,7 @@ The last live confirmation was 12-21 06:55Z: storage-blocked (`database_cap_reac
 | Halt | presumed day 70 |
 | Published EDGAR business days presumed missed | 46 (10-23 → 12-30; 12-30 index confirmed published 06:54:57Z), counted with `discovery_state._filing_day` |
 | Default catch-up floor | 2026-12-02 (`src/accountant/sec/discovery_state.py:16` `HISTORY_DAYS = 30`; `:109` floor) |
-| Halted business days outside the window | 26 (10-23 → 12-01). Wed 12-02 leaves the window on 2027-01-01, a holiday, so the count stays 26 until Wed 12-02 drops out on 01-01 and Thu 12-03 on 01-02 (calendar-day window). Catch-up needs an explicit start of 2026-10-23. |
+| Halted business days outside the window | 26 (10-23 → 12-01). The window is calendar-day based, so Wed 12-02 leaves it on 2027-01-01 (making 27) even though 01-01 is a holiday. Catch-up needs an explicit start of 2026-10-23. |
 | DB/disk/WAL | UNVERIFIED (no access) |
 | Backup/restore evidence | none on the systemd deployment (HIGH-008/009, MED-005) |
 | CI | latest run #136 (12-30 audit branch, 7c590e5) success; `main` last ran 11-09 |
